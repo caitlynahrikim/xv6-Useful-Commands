@@ -6,7 +6,7 @@ CSC 262 Operating Systems Project: Extending xv6 with useful command-line utilit
  
 This branch contains my individual contribution to the CSC 262 Operating Systems project. The goal of my work was to build a program that tests an xv6-RISC-V kernel for security bugs and reports whether each one is `VULNERABLE` or `SAFE`.
  
-My project started from `xv6-vuln-labs`, which is inspired by two xv6 security labs from a Medium article. That version only worked in my personal `xv6-vuln-labs` folder. I adapted it to run in a copy of the class `xv6-labs-2026` folder.
+My project started from `xv6-vuln-labs`, a clone of Lamaan Ali Bukhsh's [OS_vuln_labs-xv6-riscv-](https://github.com/LamaanAliBukhsh/OS_vuln_labs-xv6-riscv-) repository, which is based on the two labs in the Medium article [Simulating OS Vulnerabilities in xv6: A Pair of Hands-On Security Labs](https://medium.com/@lamaanali6/simulating-os-vulnerabilities-in-xv6-a-pair-of-hands-on-security-labs-a03099639810) (December 2025).
  
 My implementation focuses on two main parts:
  
@@ -313,7 +313,13 @@ The following tests were performed during development:
 - Check more system call handlers for bad sizes, bad pointers and over-long file paths.
 - Check memory management, such as user access to kernel memory and writes to read-only pages.
 - Make each check one function plus one row in a table, so new checks are easy to add.
- 
+
+## References
+
+- Lamaan Ali Bukhsh, [Simulating OS Vulnerabilities in xv6: A Pair of Hands-On Security Labs](https://medium.com/@lamaanali6/simulating-os-vulnerabilities-in-xv6-a-pair-of-hands-on-security-labs-a03099639810), Medium, December 31, 2025. Source of the two original labs (buffer overread and privilege escalation).
+- [OS_vuln_labs-xv6-riscv-](https://github.com/LamaanAliBukhsh/OS_vuln_labs-xv6-riscv-), the original lab repository by Lamaan Ali Bukhsh. My `xv6-vuln-labs` folder is a clone of this repo.
+- [xv6-riscv](https://github.com/mit-pdos/xv6-riscv), MIT's official xv6 repository.
+
 ## Author
  
 Caitlyn Kim
