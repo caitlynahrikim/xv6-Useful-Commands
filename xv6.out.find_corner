@@ -1,0 +1,19 @@
+
+xv6 kernel is booting
+
+hart 1 starting
+hart 2 starting
+init: starting sh
+$ mkdir d1
+mkdir: d1 failed to create
+$ echo > d1/6kLRgyVA
+$ mkdir d2
+mkdir: d2 failed to create
+$ mkdir d2/C8QmNrKX
+$ find . 6kLRgyVA
+./d1/6kLRgyVA
+$ find . sGpbLnn0
+$ find . C8QmNrKX
+$ echo DONE
+DONE
+$ qemu-system-riscv64: terminating on signal 15 from pid 5988 (<unknown process>)
