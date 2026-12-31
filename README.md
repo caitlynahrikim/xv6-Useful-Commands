@@ -95,7 +95,7 @@ New system calls: `getprocinfo()`, `setroot()` and `readpassword()`, using syste
 ### 1. Clone the repository
  
 ```
-git clone https://github.com/JJ-Cham/xv6-useful-commands.git
+git clone https://github.com/caitlynahrikim/xv6-useful-commands.git
 cd xv6-useful-commands
 ```
  
